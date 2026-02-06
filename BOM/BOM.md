@@ -1,5 +1,5 @@
 # Servo Motors
-## 2 25kg/cm digital serovs
+## 2 20kg/cm digital serovs
 ## 1 15kg/cm digital servos
 ## 3 MG996R analog servos 
 # Power Supply
