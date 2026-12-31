@@ -4,7 +4,7 @@
 
 An arm with five joints and a gripper, built from bought aluminium brackets.
 
-![Complete setup](images/roboarm%20complete%20setup.jpeg)
+![Complete setup](images/roboarm%20completesetup.jpeg)
 
 ## Joints
 
